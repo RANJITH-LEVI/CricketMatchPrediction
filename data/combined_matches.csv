@@ -1,0 +1,928 @@
+team1,team2,toss_winner,toss_decision,winner,venue,city,format
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Delhi Daredevils,Rajasthan Royals,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Royal Challengers Bangalore,Wankhede Stadium,Mumbai,T20
+Deccan Chargers,Kolkata Knight Riders,Deccan Chargers,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Deccan Chargers,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Mumbai Indians,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,Dr DY Patil Sports Academy,Mumbai,T20
+Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Deccan Chargers,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers,bat,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai,T20
+Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai,T20
+Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Feroz Shah Kotla,Delhi,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Deccan Chargers,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Kings XI Punjab,Kings XI Punjab,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders,bat,Kolkata Knight Riders,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Delhi Daredevils,Deccan Chargers,Deccan Chargers,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,Kings XI Punjab,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Mumbai Indians,Deccan Chargers,Deccan Chargers,field,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,Eden Gardens,Kolkata,T20
+Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Kings XI Punjab,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Deccan Chargers,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Deccan Chargers,Chennai Super Kings,Deccan Chargers,bat,Chennai Super Kings,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,Rajasthan Royals,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,Chennai Super Kings,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Dr DY Patil Sports Academy,Mumbai,T20
+Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,Newlands,Cape Town,T20
+Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,Newlands,Cape Town,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Newlands,Cape Town,T20
+Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders,bat,Deccan Chargers,Newlands,Cape Town,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,St George's Park,Port Elizabeth,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Kingsmead,Durban,T20
+Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers,bat,Deccan Chargers,Newlands,Cape Town,T20
+Delhi Daredevils,Chennai Super Kings,Delhi Daredevils,bat,Delhi Daredevils,Kingsmead,Durban,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,Newlands,Cape Town,T20
+Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,Kings XI Punjab,Kingsmead,Durban,T20
+Deccan Chargers,Mumbai Indians,Deccan Chargers,bat,Deccan Chargers,Kingsmead,Durban,T20
+Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore,bat,Delhi Daredevils,St George's Park,Port Elizabeth,T20
+Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,bat,Kings XI Punjab,Newlands,Cape Town,T20
+Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,Kingsmead,Durban,T20
+Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,St George's Park,Port Elizabeth,T20
+Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,Rajasthan Royals,SuperSport Park,Centurion,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Royal Challengers Bangalore,Kingsmead,Durban,T20
+Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,Kings XI Punjab,Kingsmead,Durban,T20
+Deccan Chargers,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,SuperSport Park,Centurion,T20
+Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,SuperSport Park,Centurion,T20
+Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,Buffalo Park,East London,T20
+Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,Kingsmead,Durban,T20
+Deccan Chargers,Rajasthan Royals,Deccan Chargers,bat,Rajasthan Royals,St George's Park,Port Elizabeth,T20
+Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Chennai Super Kings,New Wanderers Stadium,Johannesburg,T20
+Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,bat,Kings XI Punjab,St George's Park,Port Elizabeth,T20
+Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Royal Challengers Bangalore,New Wanderers Stadium,Johannesburg,T20
+Chennai Super Kings,Deccan Chargers,Chennai Super Kings,bat,Chennai Super Kings,Buffalo Park,East London,T20
+Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Rajasthan Royals,Kingsmead,Durban,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Delhi Daredevils,Kingsmead,Durban,T20
+Deccan Chargers,Mumbai Indians,Deccan Chargers,bat,Deccan Chargers,SuperSport Park,Centurion,T20
+Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,SuperSport Park,Centurion,T20
+Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,SuperSport Park,Centurion,T20
+Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,Delhi Daredevils,Buffalo Park,East London,T20
+Deccan Chargers,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,De Beers Diamond Oval,Kimberley,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,De Beers Diamond Oval,Kimberley,T20
+Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,St George's Park,Port Elizabeth,T20
+Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,New Wanderers Stadium,Johannesburg,T20
+Deccan Chargers,Rajasthan Royals,Deccan Chargers,bat,Deccan Chargers,De Beers Diamond Oval,Kimberley,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,SuperSport Park,Centurion,T20
+Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,Mumbai Indians,SuperSport Park,Centurion,T20
+Delhi Daredevils,Deccan Chargers,Deccan Chargers,field,Delhi Daredevils,Kingsmead,Durban,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Royal Challengers Bangalore,Kingsmead,Durban,T20
+Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Rajasthan Royals,Kingsmead,Durban,T20
+Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,OUTsurance Oval,Bloemfontein,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,St George's Park,Port Elizabeth,T20
+Kolkata Knight Riders,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,New Wanderers Stadium,Johannesburg,T20
+Kings XI Punjab,Deccan Chargers,Deccan Chargers,field,Kings XI Punjab,New Wanderers Stadium,Johannesburg,T20
+Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,Delhi Daredevils,OUTsurance Oval,Bloemfontein,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,SuperSport Park,Centurion,T20
+Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils,bat,Royal Challengers Bangalore,New Wanderers Stadium,Johannesburg,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Kingsmead,Durban,T20
+Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,Kingsmead,Durban,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,SuperSport Park,Centurion,T20
+Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,SuperSport Park,Centurion,T20
+Delhi Daredevils,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,SuperSport Park,Centurion,T20
+Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,New Wanderers Stadium,Johannesburg,T20
+Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Deccan Chargers,New Wanderers Stadium,Johannesburg,T20
+Kolkata Knight Riders,Deccan Chargers,Deccan Chargers,field,Kolkata Knight Riders,Dr DY Patil Sports Academy,Mumbai,T20
+Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,Brabourne Stadium,Mumbai,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Deccan Chargers,Chennai Super Kings,Deccan Chargers,bat,Deccan Chargers,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,bat,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,Eden Gardens,Kolkata,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Chennai Super Kings,Delhi Daredevils,bat,Chennai Super Kings,Feroz Shah Kotla,Delhi,T20
+Deccan Chargers,Kings XI Punjab,Kings XI Punjab,field,Deccan Chargers,Barabati Stadium,Cuttack,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Royal Challengers Bangalore,Brabourne Stadium,Mumbai,T20
+Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,Deccan Chargers,Barabati Stadium,Cuttack,T20
+Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Kings XI Punjab,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,Brabourne Stadium,Mumbai,T20
+Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Brabourne Stadium,Mumbai,T20
+Deccan Chargers,Rajasthan Royals,Deccan Chargers,bat,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,bat,Kolkata Knight Riders,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Daredevils,M Chinnaswamy Stadium,Bangalore,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Mumbai Indians,Deccan Chargers,Deccan Chargers,field,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai,T20
+Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Brabourne Stadium,Mumbai,T20
+Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,bat,Royal Challengers Bangalore,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Mumbai Indians,Deccan Chargers,Mumbai Indians,bat,Mumbai Indians,Brabourne Stadium,Mumbai,T20
+Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders,bat,Kings XI Punjab,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Deccan Chargers,Rajasthan Royals,bat,Rajasthan Royals,"Vidarbha Cricket Association Stadium, Jamtha",Nagpur,T20
+Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Rajasthan Royals,Kings XI Punjab,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Chennai Super Kings,Deccan Chargers,Chennai Super Kings,bat,Deccan Chargers,"Vidarbha Cricket Association Stadium, Jamtha",Nagpur,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Kings XI Punjab,Delhi Daredevils,bat,Kings XI Punjab,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,Sawai Mansingh Stadium,Jaipur,T20
+Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Deccan Chargers,"Vidarbha Cricket Association Stadium, Jamtha",Nagpur,T20
+Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,Mumbai Indians,Brabourne Stadium,Mumbai,T20
+Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,Sawai Mansingh Stadium,Jaipur,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Delhi Daredevils,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,M Chinnaswamy Stadium,Bangalore,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,Deccan Chargers,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai,T20
+Chennai Super Kings,Deccan Chargers,Chennai Super Kings,bat,Chennai Super Kings,Dr DY Patil Sports Academy,Mumbai,T20
+Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers,bat,Royal Challengers Bangalore,Dr DY Patil Sports Academy,Mumbai,T20
+Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,Dr DY Patil Sports Academy,Mumbai,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Deccan Chargers,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kochi Tuskers Kerala,Royal Challengers Bangalore,Kochi Tuskers Kerala,bat,Royal Challengers Bangalore,Nehru Stadium,Kochi,T20
+Delhi Daredevils,Mumbai Indians,Delhi Daredevils,bat,Mumbai Indians,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Pune Warriors,Kings XI Punjab,bat,Pune Warriors,Dr DY Patil Sports Academy,Mumbai,T20
+Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Kochi Tuskers Kerala,Pune Warriors,Kochi Tuskers Kerala,bat,Pune Warriors,Dr DY Patil Sports Academy,Mumbai,T20
+Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Sawai Mansingh Stadium,Jaipur,T20
+Mumbai Indians,Kochi Tuskers Kerala,Kochi Tuskers Kerala,field,Kochi Tuskers Kerala,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Deccan Chargers,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Pune Warriors,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Dr DY Patil Sports Academy,Mumbai,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Chennai Super Kings,Kochi Tuskers Kerala,Kochi Tuskers Kerala,field,Kochi Tuskers Kerala,Nehru Stadium,Kochi,T20
+Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,Deccan Chargers,Feroz Shah Kotla,Delhi,T20
+Pune Warriors,Mumbai Indians,Pune Warriors,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kochi Tuskers Kerala,Kolkata Knight Riders,Kolkata Knight Riders,field,Kochi Tuskers Kerala,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Deccan Chargers,Deccan Chargers,field,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kochi Tuskers Kerala,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Chennai Super Kings,Pune Warriors,Pune Warriors,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Feroz Shah Kotla,Delhi,T20
+Pune Warriors,Chennai Super Kings,Pune Warriors,bat,Chennai Super Kings,Dr DY Patil Sports Academy,Mumbai,T20
+Deccan Chargers,Kochi Tuskers Kerala,Kochi Tuskers Kerala,field,Deccan Chargers,Nehru Stadium,Kochi,T20
+Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils,field,Kolkata Knight Riders,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Pune Warriors,Pune Warriors,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Kochi Tuskers Kerala,Delhi Daredevils,bat,Delhi Daredevils,Nehru Stadium,Kochi,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Pune Warriors,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Chennai Super Kings,Deccan Chargers,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Delhi Daredevils,Kochi Tuskers Kerala,Kochi Tuskers Kerala,field,Kochi Tuskers Kerala,Feroz Shah Kotla,Delhi,T20
+Kolkata Knight Riders,Deccan Chargers,Deccan Chargers,field,Kolkata Knight Riders,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Mumbai Indians,Pune Warriors,Pune Warriors,field,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai,T20
+Kochi Tuskers Kerala,Kolkata Knight Riders,Kolkata Knight Riders,field,Kochi Tuskers Kerala,Nehru Stadium,Kochi,T20
+Deccan Chargers,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kochi Tuskers Kerala,Royal Challengers Bangalore,Kochi Tuskers Kerala,bat,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kings XI Punjab,Pune Warriors,Kings XI Punjab,bat,Pune Warriors,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,Sawai Mansingh Stadium,Jaipur,T20
+Deccan Chargers,Pune Warriors,Deccan Chargers,bat,Pune Warriors,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Sawai Mansingh Stadium,Jaipur,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kochi Tuskers Kerala,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,Holkar Cricket Stadium,Indore,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Deccan Chargers,Mumbai Indians,Deccan Chargers,bat,Deccan Chargers,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Kings XI Punjab,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Rajasthan Royals,Kochi Tuskers Kerala,Kochi Tuskers Kerala,field,Kochi Tuskers Kerala,Holkar Cricket Stadium,Indore,T20
+Pune Warriors,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,Dr DY Patil Sports Academy,Mumbai,T20
+Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab,bat,Kings XI Punjab,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Chennai Super Kings,Kochi Tuskers Kerala,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Pune Warriors,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Dr DY Patil Sports Academy,Mumbai,T20
+Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,Wankhede Stadium,Mumbai,T20
+Deccan Chargers,Kings XI Punjab,Kings XI Punjab,field,Deccan Chargers,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Delhi Daredevils,Pune Warriors,Delhi Daredevils,bat,,Feroz Shah Kotla,Delhi,T20
+Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Eden Gardens,Kolkata,T20
+Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Wankhede Stadium,Mumbai,T20
+Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Eden Gardens,Kolkata,T20
+Pune Warriors,Mumbai Indians,Mumbai Indians,field,Pune Warriors,Wankhede Stadium,Mumbai,T20
+Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Chennai Super Kings,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Pune Warriors,Kings XI Punjab,Pune Warriors,bat,Pune Warriors,Subrata Roy Sahara Stadium,Pune,T20
+Deccan Chargers,Mumbai Indians,Deccan Chargers,bat,Mumbai Indians,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Pune Warriors,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Chennai Super Kings,Pune Warriors,Chennai Super Kings,bat,Pune Warriors,Subrata Roy Sahara Stadium,Pune,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kings XI Punjab,Eden Gardens,Kolkata,T20
+Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Rajasthan Royals,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Wankhede Stadium,Mumbai,T20
+Deccan Chargers,Rajasthan Royals,Deccan Chargers,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Pune Warriors,Royal Challengers Bangalore,Pune Warriors,bat,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,Kolkata Knight Riders,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Deccan Chargers,Delhi Daredevils,Deccan Chargers,bat,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Chennai Super Kings,Pune Warriors,Pune Warriors,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Pune Warriors,Delhi Daredevils,Delhi Daredevils,field,Pune Warriors,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Kings XI Punjab,Wankhede Stadium,Mumbai,T20
+Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Barabati Stadium,Cuttack,T20
+Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,Sawai Mansingh Stadium,Jaipur,T20
+Pune Warriors,Delhi Daredevils,Pune Warriors,bat,Delhi Daredevils,Subrata Roy Sahara Stadium,Pune,T20
+Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,Mumbai Indians,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Deccan Chargers,Pune Warriors,Deccan Chargers,bat,Deccan Chargers,Subrata Roy Sahara Stadium,Pune,T20
+Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,Kings XI Punjab,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Deccan Chargers,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Deccan Chargers,Pune Warriors,Deccan Chargers,bat,Deccan Chargers,Barabati Stadium,Cuttack,T20
+Rajasthan Royals,Delhi Daredevils,Rajasthan Royals,bat,Delhi Daredevils,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Pune Warriors,Mumbai Indians,bat,Mumbai Indians,Subrata Roy Sahara Stadium,Pune,T20
+Chennai Super Kings,Deccan Chargers,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Pune Warriors,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Rajasthan Royals,Kings XI Punjab,Rajasthan Royals,bat,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,Kolkata Knight Riders,Feroz Shah Kotla,Delhi,T20
+Pune Warriors,Rajasthan Royals,Pune Warriors,bat,Rajasthan Royals,Subrata Roy Sahara Stadium,Pune,T20
+Kings XI Punjab,Deccan Chargers,Deccan Chargers,field,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Wankhede Stadium,Mumbai,T20
+Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Sawai Mansingh Stadium,Jaipur,T20
+Royal Challengers Bangalore,Pune Warriors,Pune Warriors,field,Royal Challengers Bangalore,Subrata Roy Sahara Stadium,Pune,T20
+Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Rajasthan Royals,Pune Warriors,Rajasthan Royals,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Deccan Chargers,Kings XI Punjab,Deccan Chargers,bat,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Royal Challengers Bangalore,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Deccan Chargers,Rajasthan Royals,bat,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Kolkata Knight Riders,Pune Warriors,Kolkata Knight Riders,bat,Kolkata Knight Riders,Subrata Roy Sahara Stadium,Pune,T20
+Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,Sawai Mansingh Stadium,Jaipur,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Kolkata Knight Riders,Subrata Roy Sahara Stadium,Pune,T20
+Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Pune Warriors,Pune Warriors,field,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Delhi Daredevils,Rajasthan Royals,bat,Rajasthan Royals,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Pune Warriors,Kings XI Punjab,Pune Warriors,bat,Kings XI Punjab,Subrata Roy Sahara Stadium,Pune,T20
+Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Rajasthan Royals,Pune Warriors,Rajasthan Royals,bat,Pune Warriors,Subrata Roy Sahara Stadium,Pune,T20
+Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,Sunrisers Hyderabad,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Pune Warriors,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Pune Warriors,Chennai Super Kings,Pune Warriors,bat,Pune Warriors,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Pune Warriors,Pune Warriors,field,Sunrisers Hyderabad,Subrata Roy Sahara Stadium,Pune,T20
+Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Chennai Super Kings,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,Eden Gardens,Kolkata,T20
+Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Pune Warriors,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Royal Challengers Bangalore,Pune Warriors,Pune Warriors,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Kings XI Punjab,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,Eden Gardens,Kolkata,T20
+Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Delhi Daredevils,Pune Warriors,Pune Warriors,field,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,Raipur,T20
+Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Pune Warriors,Chennai Super Kings,bat,Chennai Super Kings,Subrata Roy Sahara Stadium,Pune,T20
+Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,Raipur,T20
+Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Royal Challengers Bangalore,Pune Warriors,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,Subrata Roy Sahara Stadium,Pune,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Pune Warriors,Rajasthan Royals,Pune Warriors,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Rajasthan Royals,Delhi Daredevils,bat,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Kolkata Knight Riders,Pune Warriors,Kolkata Knight Riders,bat,Kolkata Knight Riders,Subrata Roy Sahara Stadium,Pune,T20
+Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Royal Challengers Bangalore,Feroz Shah Kotla,Delhi,T20
+Pune Warriors,Mumbai Indians,Pune Warriors,bat,Mumbai Indians,Subrata Roy Sahara Stadium,Pune,T20
+Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,JSCA International Stadium Complex,Ranchi,T20
+Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sawai Mansingh Stadium,Jaipur,T20
+Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Pune Warriors,Kolkata Knight Riders,Kolkata Knight Riders,field,Pune Warriors,JSCA International Stadium Complex,Ranchi,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Kings XI Punjab,Himachal Pradesh Cricket Association Stadium,Dharamsala,T20
+Pune Warriors,Delhi Daredevils,Pune Warriors,bat,Pune Warriors,Subrata Roy Sahara Stadium,Pune,T20
+Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Chennai Super Kings,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,Eden Gardens,Kolkata,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,Eden Gardens,Kolkata,T20
+Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Kolkata Knight Riders,Sheikh Zayed Stadium,Abu Dhabi,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Sharjah Cricket Stadium,Sharjah,T20
+Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Kings XI Punjab,Sheikh Zayed Stadium,Abu Dhabi,T20
+Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sheikh Zayed Stadium,Abu Dhabi,T20
+Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Dubai International Cricket Stadium,,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Delhi Daredevils,Dubai International Cricket Stadium,,T20
+Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,Sharjah Cricket Stadium,Sharjah,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Chennai Super Kings,Sheikh Zayed Stadium,Abu Dhabi,T20
+Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kings XI Punjab,Sharjah Cricket Stadium,Sharjah,T20
+Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,Dubai International Cricket Stadium,,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,Sharjah Cricket Stadium,Sharjah,T20
+Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Dubai International Cricket Stadium,,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,Dubai International Cricket Stadium,,T20
+Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Sheikh Zayed Stadium,Abu Dhabi,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kings XI Punjab,Sheikh Zayed Stadium,Abu Dhabi,T20
+Mumbai Indians,Delhi Daredevils,Mumbai Indians,bat,Delhi Daredevils,Sharjah Cricket Stadium,Sharjah,T20
+Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Chennai Super Kings,Sharjah Cricket Stadium,Sharjah,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,Dubai International Cricket Stadium,,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,Sheikh Zayed Stadium,Abu Dhabi,T20
+Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,Dubai International Cricket Stadium,,T20
+Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,JSCA International Stadium Complex,Ranchi,T20
+Kings XI Punjab,Mumbai Indians,Kings XI Punjab,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Delhi Daredevils,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils,bat,Kolkata Knight Riders,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Kings XI Punjab,Barabati Stadium,Cuttack,T20
+Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kings XI Punjab,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Barabati Stadium,Cuttack,T20
+Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Rajasthan Royals,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,JSCA International Stadium Complex,Ranchi,T20
+Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Barabati Stadium,Cuttack,T20
+Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Royal Challengers Bangalore,JSCA International Stadium Complex,Ranchi,T20
+Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,Feroz Shah Kotla,Delhi,T20
+Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,JSCA International Stadium Complex,Ranchi,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Rajasthan Royals,Rajasthan Royals,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,Brabourne Stadium,Mumbai,T20
+Kings XI Punjab,Chennai Super Kings,Chennai Super Kings,field,Kings XI Punjab,Wankhede Stadium,Mumbai,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Chennai Super Kings,Delhi Daredevils,Delhi Daredevils,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Rajasthan Royals,Maharashtra Cricket Association Stadium,Pune,T20
+Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Mumbai Indians,Mumbai Indians,field,Kings XI Punjab,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Delhi Daredevils,Kings XI Punjab,bat,Delhi Daredevils,Maharashtra Cricket Association Stadium,Pune,T20
+Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,Wankhede Stadium,Mumbai,T20
+Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils,bat,Delhi Daredevils,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,Pune,T20
+Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Kings XI Punjab,Kings XI Punjab,field,Kings XI Punjab,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,M Chinnaswamy Stadium,Bangalore,T20
+Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,"Sardar Patel Stadium, Motera",Ahmedabad,T20
+Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Kings XI Punjab,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab,field,Sunrisers Hyderabad,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,,M Chinnaswamy Stadium,Bangalore,T20
+Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Mumbai Indians,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Delhi Daredevils,Delhi Daredevils,field,Rajasthan Royals,Brabourne Stadium,Mumbai,T20
+Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Mumbai Indians,Delhi Daredevils,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,Brabourne Stadium,Mumbai,T20
+Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Mumbai Indians,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Shaheed Veer Narayan Singh International Stadium,Raipur,T20
+Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,Wankhede Stadium,Mumbai,T20
+Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Chennai Super Kings,"MA Chidambaram Stadium, Chepauk",Chennai,T20
+Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Chennai Super Kings,Delhi Daredevils,Chennai Super Kings,bat,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,Raipur,T20
+Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Chennai Super Kings,Kings XI Punjab,bat,Chennai Super Kings,"Punjab Cricket Association Stadium, Mohali",Chandigarh,T20
+Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,Brabourne Stadium,Mumbai,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,Maharashtra Cricket Association Stadium,Pune,T20
+Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,JSCA International Stadium Complex,Ranchi,T20
+Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,Eden Gardens,Kolkata,T20
+Mumbai Indians,Rising Pune Supergiants,Mumbai Indians,bat,Rising Pune Supergiants,Wankhede Stadium,Mumbai,T20
+Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Eden Gardens,Kolkata,T20
+Rising Pune Supergiants,Gujarat Lions,Rising Pune Supergiants,bat,Gujarat Lions,Saurashtra Cricket Association Stadium,Rajkot,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,Wankhede Stadium,Mumbai,T20
+Rising Pune Supergiants,Kings XI Punjab,Rising Pune Supergiants,bat,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,M Chinnaswamy Stadium,Bangalore,T20
+Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,Saurashtra Cricket Association Stadium,Rajkot,T20
+Royal Challengers Bangalore,Rising Pune Supergiants,Rising Pune Supergiants,field,Royal Challengers Bangalore,Maharashtra Cricket Association Stadium,Pune,T20
+Delhi Daredevils,Mumbai Indians,Mumbai Indians,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Royal Challengers Bangalore,Gujarat Lions,Royal Challengers Bangalore,bat,Gujarat Lions,Saurashtra Cricket Association Stadium,Rajkot,T20
+Rising Pune Supergiants,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,Pune,T20
+Mumbai Indians,Kings XI Punjab,Kings XI Punjab,field,Mumbai Indians,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Sunrisers Hyderabad,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Gujarat Lions,Delhi Daredevils,Delhi Daredevils,field,Gujarat Lions,Feroz Shah Kotla,Delhi,T20
+Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Wankhede Stadium,Mumbai,T20
+Rising Pune Supergiants,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,Maharashtra Cricket Association Stadium,Pune,T20
+Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Daredevils,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Kings XI Punjab,Gujarat Lions,Gujarat Lions,field,Kings XI Punjab,Saurashtra Cricket Association Stadium,Rajkot,T20
+Rising Pune Supergiants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,Maharashtra Cricket Association Stadium,Pune,T20
+Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,M Chinnaswamy Stadium,Bangalore,T20
+Gujarat Lions,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Saurashtra Cricket Association Stadium,Rajkot,T20
+Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,Feroz Shah Kotla,Delhi,T20
+Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Rising Pune Supergiants,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kings XI Punjab,Delhi Daredevils,Delhi Daredevils,field,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Kolkata Knight Riders,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,Eden Gardens,Kolkata,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Sunrisers Hyderabad,Rising Pune Supergiants,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,T20
+Mumbai Indians,Kings XI Punjab,Mumbai Indians,bat,Kings XI Punjab,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Royal Challengers Bangalore,Gujarat Lions,Gujarat Lions,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Rising Pune Supergiants,Kolkata Knight Riders,Rising Pune Supergiants,bat,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab,bat,Sunrisers Hyderabad,"Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,T20
+Mumbai Indians,Delhi Daredevils,Delhi Daredevils,field,Mumbai Indians,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Kolkata Knight Riders,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,Green Park,Kanpur,T20
+Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils,field,Delhi Daredevils,Shaheed Veer Narayan Singh International Stadium,Raipur,T20
+Kings XI Punjab,Rising Pune Supergiants,Kings XI Punjab,bat,Rising Pune Supergiants,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,T20
+Mumbai Indians,Gujarat Lions,Gujarat Lions,field,Gujarat Lions,Green Park,Kanpur,T20
+Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,Eden Gardens,Kolkata,T20
+Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,Shaheed Veer Narayan Singh International Stadium,Raipur,T20
+Gujarat Lions,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,M Chinnaswamy Stadium,Bangalore,T20
+Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,Feroz Shah Kotla,Delhi,T20
+Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,Feroz Shah Kotla,Delhi,T20
+Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,M Chinnaswamy Stadium,Bangalore,T20
+Bangladesh,Australia,Bangladesh,field,Bangladesh,Wankhede Stadium,Mumbai,ODI
+England,Bangladesh,England,field,England,Wankhede Stadium,London,ODI
+Afghanistan,England,Afghanistan,bat,Afghanistan,Eden Gardens,Kolkata,ODI
+West Indies,Afghanistan,West Indies,field,West Indies,Lord's,Mumbai,ODI
+England,Sri Lanka,Sri Lanka,bat,Sri Lanka,Wankhede Stadium,Mumbai,ODI
+Bangladesh,West Indies,West Indies,field,Bangladesh,Eden Gardens,Melbourne,ODI
+New Zealand,South Africa,New Zealand,bat,South Africa,Eden Gardens,London,ODI
+West Indies,Pakistan,Pakistan,field,West Indies,Wankhede Stadium,London,ODI
+Bangladesh,Afghanistan,Bangladesh,bat,Bangladesh,Wankhede Stadium,London,ODI
+Pakistan,South Africa,Pakistan,bat,South Africa,Lord's,Mumbai,ODI
+Bangladesh,Afghanistan,Bangladesh,bat,Bangladesh,Lord's,Mumbai,ODI
+Sri Lanka,Australia,Australia,field,Sri Lanka,Melbourne Cricket Ground,Mumbai,ODI
+England,Pakistan,England,bat,Pakistan,Melbourne Cricket Ground,Mumbai,ODI
+Bangladesh,Afghanistan,Bangladesh,bat,Bangladesh,Lord's,Mumbai,ODI
+India,Australia,Australia,bat,Australia,The Oval,Mumbai,ODI
+South Africa,Afghanistan,Afghanistan,field,Afghanistan,Lord's,Mumbai,ODI
+South Africa,Australia,Australia,bat,South Africa,The Oval,Mumbai,ODI
+Afghanistan,Australia,Afghanistan,bat,Afghanistan,Melbourne Cricket Ground,Kolkata,ODI
+Bangladesh,Australia,Bangladesh,bat,Bangladesh,Eden Gardens,Melbourne,ODI
+India,Australia,Australia,field,Australia,The Oval,Sydney,ODI
+Pakistan,Australia,Pakistan,field,Pakistan,Melbourne Cricket Ground,Kolkata,ODI
+South Africa,New Zealand,New Zealand,bat,South Africa,Lord's,Kolkata,ODI
+New Zealand,Afghanistan,Afghanistan,field,Afghanistan,Melbourne Cricket Ground,Mumbai,ODI
+Sri Lanka,India,India,field,India,Wankhede Stadium,Melbourne,ODI
+New Zealand,Afghanistan,Afghanistan,bat,New Zealand,Wankhede Stadium,Sydney,ODI
+Afghanistan,West Indies,Afghanistan,bat,West Indies,The Oval,Kolkata,ODI
+Sri Lanka,West Indies,West Indies,field,Sri Lanka,Eden Gardens,Kolkata,ODI
+England,India,India,bat,India,Melbourne Cricket Ground,Melbourne,ODI
+England,India,England,bat,England,Lord's,Kolkata,ODI
+India,West Indies,West Indies,field,West Indies,Lord's,Kolkata,ODI
+India,Sri Lanka,Sri Lanka,field,Sri Lanka,Lord's,London,ODI
+Afghanistan,Sri Lanka,Sri Lanka,field,Afghanistan,Lord's,London,ODI
+India,New Zealand,New Zealand,field,New Zealand,Eden Gardens,Melbourne,ODI
+New Zealand,South Africa,South Africa,bat,South Africa,Wankhede Stadium,London,ODI
+South Africa,Australia,South Africa,field,Australia,Lord's,Sydney,ODI
+West Indies,Australia,Australia,field,West Indies,The Oval,Sydney,ODI
+England,New Zealand,England,field,New Zealand,Wankhede Stadium,Sydney,ODI
+Afghanistan,Sri Lanka,Afghanistan,bat,Afghanistan,Eden Gardens,Sydney,ODI
+Australia,India,Australia,bat,India,Melbourne Cricket Ground,Melbourne,ODI
+India,South Africa,South Africa,field,South Africa,Eden Gardens,London,ODI
+Afghanistan,Bangladesh,Bangladesh,field,Bangladesh,Wankhede Stadium,Sydney,ODI
+India,Sri Lanka,Sri Lanka,field,India,The Oval,Sydney,ODI
+England,Afghanistan,England,bat,England,Eden Gardens,Kolkata,ODI
+Sri Lanka,West Indies,Sri Lanka,bat,Sri Lanka,Lord's,Kolkata,ODI
+Australia,Pakistan,Australia,bat,Pakistan,Melbourne Cricket Ground,Melbourne,ODI
+South Africa,West Indies,West Indies,field,South Africa,Melbourne Cricket Ground,Sydney,ODI
+Pakistan,Bangladesh,Pakistan,field,Bangladesh,Wankhede Stadium,Kolkata,ODI
+Australia,West Indies,Australia,bat,Australia,Wankhede Stadium,Kolkata,ODI
+Afghanistan,England,Afghanistan,bat,Afghanistan,Eden Gardens,Mumbai,ODI
+South Africa,England,South Africa,field,South Africa,The Oval,Sydney,ODI
+Australia,Pakistan,Australia,bat,Australia,Eden Gardens,Melbourne,ODI
+England,South Africa,South Africa,bat,South Africa,Wankhede Stadium,Kolkata,ODI
+Pakistan,India,Pakistan,bat,India,Melbourne Cricket Ground,Mumbai,ODI
+New Zealand,South Africa,New Zealand,field,New Zealand,Lord's,Melbourne,ODI
+Pakistan,Australia,Australia,field,Pakistan,Wankhede Stadium,Mumbai,ODI
+New Zealand,South Africa,New Zealand,bat,South Africa,Melbourne Cricket Ground,Kolkata,ODI
+India,Bangladesh,Bangladesh,field,India,Lord's,Kolkata,ODI
+South Africa,Australia,South Africa,field,South Africa,Eden Gardens,Melbourne,ODI
+New Zealand,India,India,bat,India,Melbourne Cricket Ground,Melbourne,ODI
+England,West Indies,West Indies,field,England,The Oval,Kolkata,ODI
+New Zealand,Australia,New Zealand,field,New Zealand,Eden Gardens,Mumbai,ODI
+Sri Lanka,Afghanistan,Afghanistan,field,Afghanistan,Wankhede Stadium,London,ODI
+India,England,England,field,England,Eden Gardens,London,ODI
+New Zealand,Australia,Australia,bat,New Zealand,Melbourne Cricket Ground,London,ODI
+West Indies,England,West Indies,bat,England,Wankhede Stadium,Mumbai,ODI
+West Indies,England,West Indies,bat,West Indies,Wankhede Stadium,Mumbai,ODI
+Afghanistan,India,Afghanistan,field,India,Melbourne Cricket Ground,Kolkata,ODI
+Australia,Bangladesh,Australia,bat,Bangladesh,Wankhede Stadium,London,ODI
+England,Australia,England,bat,Australia,Lord's,Melbourne,ODI
+Australia,West Indies,West Indies,bat,West Indies,Lord's,Mumbai,ODI
+South Africa,Pakistan,Pakistan,bat,South Africa,Wankhede Stadium,Mumbai,ODI
+India,West Indies,West Indies,field,West Indies,Wankhede Stadium,Kolkata,ODI
+Pakistan,Sri Lanka,Sri Lanka,bat,Pakistan,Lord's,Sydney,ODI
+Afghanistan,Sri Lanka,Sri Lanka,field,Sri Lanka,Wankhede Stadium,Kolkata,ODI
+Sri Lanka,India,Sri Lanka,field,India,Eden Gardens,Melbourne,ODI
+New Zealand,Pakistan,New Zealand,field,Pakistan,Wankhede Stadium,Kolkata,ODI
+Australia,Bangladesh,Bangladesh,bat,Australia,Eden Gardens,Melbourne,ODI
+Australia,West Indies,West Indies,field,Australia,Lord's,Sydney,ODI
+South Africa,West Indies,South Africa,field,West Indies,Lord's,Kolkata,ODI
+India,Afghanistan,India,bat,India,The Oval,Sydney,ODI
+South Africa,India,India,field,India,Eden Gardens,Melbourne,ODI
+Afghanistan,Bangladesh,Bangladesh,field,Afghanistan,The Oval,Kolkata,ODI
+New Zealand,England,England,bat,New Zealand,Wankhede Stadium,Kolkata,ODI
+Australia,South Africa,South Africa,bat,Australia,The Oval,Kolkata,ODI
+England,West Indies,West Indies,bat,England,The Oval,Mumbai,ODI
+Bangladesh,England,Bangladesh,field,England,Melbourne Cricket Ground,Melbourne,ODI
+Pakistan,New Zealand,Pakistan,bat,Pakistan,Wankhede Stadium,Kolkata,ODI
+India,Afghanistan,Afghanistan,field,Afghanistan,Lord's,Mumbai,ODI
+Australia,England,Australia,field,England,Wankhede Stadium,Mumbai,ODI
+England,Afghanistan,England,bat,England,Eden Gardens,Melbourne,ODI
+India,England,India,bat,England,Melbourne Cricket Ground,Kolkata,ODI
+Australia,India,India,field,Australia,Eden Gardens,Sydney,ODI
+Bangladesh,England,England,bat,Bangladesh,Wankhede Stadium,London,ODI
+Australia,Sri Lanka,Australia,bat,Australia,Lord's,Melbourne,ODI
+India,New Zealand,New Zealand,bat,India,Eden Gardens,London,ODI
+Bangladesh,Australia,Australia,bat,Bangladesh,Eden Gardens,Sydney,ODI
+England,Afghanistan,England,bat,Afghanistan,Lord's,Melbourne,ODI
+South Africa,Bangladesh,South Africa,field,Bangladesh,Wankhede Stadium,Melbourne,ODI
+England,West Indies,England,field,West Indies,Melbourne Cricket Ground,Mumbai,ODI
+New Zealand,Afghanistan,New Zealand,field,Afghanistan,Wankhede Stadium,Sydney,ODI
+Pakistan,England,Pakistan,field,Pakistan,Melbourne Cricket Ground,Kolkata,ODI
+India,New Zealand,New Zealand,bat,New Zealand,Lord's,London,ODI
+India,Afghanistan,India,bat,India,Lord's,Mumbai,ODI
+England,Bangladesh,England,bat,Bangladesh,Lord's,Kolkata,ODI
+England,West Indies,West Indies,bat,England,Melbourne Cricket Ground,Sydney,ODI
+Pakistan,South Africa,South Africa,field,Pakistan,Eden Gardens,Kolkata,ODI
+India,Australia,Australia,field,India,Eden Gardens,Kolkata,ODI
+New Zealand,Sri Lanka,New Zealand,bat,Sri Lanka,Wankhede Stadium,Sydney,ODI
+England,South Africa,England,field,England,Melbourne Cricket Ground,London,ODI
+Sri Lanka,Pakistan,Sri Lanka,bat,Pakistan,Lord's,Sydney,ODI
+England,India,England,bat,England,Lord's,Sydney,ODI
+West Indies,Sri Lanka,Sri Lanka,bat,West Indies,Eden Gardens,Kolkata,ODI
+Pakistan,Bangladesh,Bangladesh,field,Pakistan,Wankhede Stadium,London,ODI
+Sri Lanka,England,Sri Lanka,field,England,Eden Gardens,London,ODI
+Bangladesh,Pakistan,Bangladesh,field,Pakistan,Wankhede Stadium,London,ODI
+England,Afghanistan,Afghanistan,field,England,Melbourne Cricket Ground,Melbourne,ODI
+England,Pakistan,England,field,Pakistan,Melbourne Cricket Ground,Sydney,ODI
+New Zealand,India,New Zealand,bat,New Zealand,The Oval,London,ODI
+Sri Lanka,England,England,field,England,Melbourne Cricket Ground,Kolkata,ODI
+West Indies,South Africa,South Africa,bat,South Africa,The Oval,Mumbai,ODI
+Bangladesh,Australia,Bangladesh,bat,Bangladesh,Lord's,Kolkata,ODI
+West Indies,Pakistan,Pakistan,field,Pakistan,Eden Gardens,Sydney,ODI
+New Zealand,Afghanistan,Afghanistan,field,Afghanistan,Wankhede Stadium,Mumbai,ODI
+Pakistan,New Zealand,Pakistan,field,New Zealand,Wankhede Stadium,Sydney,ODI
+South Africa,West Indies,South Africa,field,South Africa,Eden Gardens,Sydney,ODI
+Pakistan,Afghanistan,Afghanistan,field,Pakistan,The Oval,Kolkata,ODI
+England,Afghanistan,Afghanistan,field,Afghanistan,The Oval,Sydney,ODI
+England,West Indies,England,bat,England,Lord's,London,ODI
+South Africa,Afghanistan,South Africa,bat,Afghanistan,Melbourne Cricket Ground,Melbourne,ODI
+New Zealand,Australia,New Zealand,field,Australia,Eden Gardens,Sydney,ODI
+Sri Lanka,Pakistan,Pakistan,field,Pakistan,Lord's,Kolkata,ODI
+Bangladesh,Pakistan,Bangladesh,field,Pakistan,The Oval,Mumbai,ODI
+New Zealand,West Indies,West Indies,bat,New Zealand,The Oval,Mumbai,ODI
+Afghanistan,Sri Lanka,Sri Lanka,bat,Afghanistan,Eden Gardens,Melbourne,ODI
+England,Afghanistan,Afghanistan,field,Afghanistan,Melbourne Cricket Ground,Sydney,ODI
+Afghanistan,Bangladesh,Afghanistan,field,Afghanistan,The Oval,Mumbai,ODI
+South Africa,Sri Lanka,Sri Lanka,bat,South Africa,Melbourne Cricket Ground,Sydney,ODI
+England,Bangladesh,England,bat,England,Melbourne Cricket Ground,Mumbai,ODI
+India,Australia,India,bat,Australia,Melbourne Cricket Ground,Sydney,ODI
+Bangladesh,Pakistan,Bangladesh,bat,Pakistan,Melbourne Cricket Ground,London,ODI
+South Africa,Pakistan,South Africa,field,South Africa,The Oval,Mumbai,ODI
+West Indies,Afghanistan,Afghanistan,bat,West Indies,Lord's,Melbourne,ODI
+England,Australia,England,bat,England,The Oval,Mumbai,ODI
+Pakistan,New Zealand,New Zealand,field,Pakistan,Melbourne Cricket Ground,Sydney,ODI
+Australia,Bangladesh,Australia,bat,Australia,Wankhede Stadium,Melbourne,ODI
+South Africa,New Zealand,South Africa,field,South Africa,Eden Gardens,Kolkata,ODI
+Sri Lanka,South Africa,South Africa,bat,South Africa,Melbourne Cricket Ground,London,ODI
+Sri Lanka,South Africa,Sri Lanka,bat,South Africa,The Oval,Sydney,ODI
+Sri Lanka,South Africa,Sri Lanka,bat,Sri Lanka,Wankhede Stadium,London,ODI
+Afghanistan,New Zealand,New Zealand,field,Afghanistan,The Oval,Kolkata,ODI
+New Zealand,South Africa,New Zealand,bat,South Africa,Eden Gardens,London,ODI
+West Indies,Pakistan,West Indies,field,Pakistan,Wankhede Stadium,Mumbai,ODI
+South Africa,England,South Africa,field,South Africa,Wankhede Stadium,Sydney,ODI
+South Africa,New Zealand,New Zealand,bat,New Zealand,Lord's,Kolkata,ODI
+Australia,England,England,field,England,Wankhede Stadium,London,ODI
+Bangladesh,New Zealand,New Zealand,field,New Zealand,Lord's,Sydney,ODI
+West Indies,New Zealand,West Indies,bat,West Indies,Melbourne Cricket Ground,Kolkata,ODI
+Sri Lanka,England,England,bat,Sri Lanka,Wankhede Stadium,Kolkata,ODI
+Afghanistan,South Africa,Afghanistan,bat,South Africa,Lord's,London,ODI
+New Zealand,India,New Zealand,field,New Zealand,Lord's,London,ODI
+New Zealand,England,England,field,New Zealand,The Oval,Sydney,ODI
+Pakistan,West Indies,Pakistan,field,West Indies,Eden Gardens,Melbourne,ODI
+South Africa,Bangladesh,Bangladesh,bat,South Africa,Wankhede Stadium,Kolkata,ODI
+Afghanistan,Sri Lanka,Sri Lanka,field,Sri Lanka,Wankhede Stadium,Kolkata,ODI
+Pakistan,New Zealand,New Zealand,field,New Zealand,Wankhede Stadium,Kolkata,ODI
+Australia,West Indies,Australia,bat,Australia,Lord's,Melbourne,ODI
+West Indies,South Africa,West Indies,field,South Africa,Eden Gardens,Sydney,ODI
+England,New Zealand,New Zealand,bat,New Zealand,Wankhede Stadium,Sydney,ODI
+West Indies,India,India,bat,India,Eden Gardens,Mumbai,ODI
+New Zealand,Afghanistan,Afghanistan,bat,Afghanistan,Wankhede Stadium,Sydney,ODI
+Bangladesh,Australia,Australia,bat,Bangladesh,Melbourne Cricket Ground,Sydney,ODI
+Australia,Afghanistan,Afghanistan,bat,Afghanistan,Eden Gardens,London,ODI
+England,Australia,England,bat,England,Melbourne Cricket Ground,Mumbai,ODI
+New Zealand,England,New Zealand,field,England,Eden Gardens,Melbourne,ODI
+Australia,Afghanistan,Australia,field,Afghanistan,Melbourne Cricket Ground,London,ODI
+Sri Lanka,Bangladesh,Bangladesh,bat,Bangladesh,Wankhede Stadium,Sydney,ODI
+Sri Lanka,New Zealand,Sri Lanka,field,Sri Lanka,Lord's,Sydney,ODI
+Bangladesh,India,India,bat,Bangladesh,Melbourne Cricket Ground,Sydney,ODI
+Afghanistan,Sri Lanka,Afghanistan,bat,Afghanistan,Eden Gardens,Kolkata,ODI
+New Zealand,Pakistan,Pakistan,field,New Zealand,Lord's,Melbourne,ODI
+West Indies,South Africa,South Africa,bat,West Indies,Wankhede Stadium,Mumbai,ODI
+Australia,Sri Lanka,Sri Lanka,field,Sri Lanka,The Oval,London,ODI
+New Zealand,Australia,New Zealand,field,New Zealand,The Oval,Melbourne,ODI
+South Africa,Afghanistan,South Africa,bat,Afghanistan,Melbourne Cricket Ground,Melbourne,ODI
+Afghanistan,Australia,Afghanistan,field,Afghanistan,The Oval,Mumbai,ODI
+India,England,England,field,England,Melbourne Cricket Ground,London,ODI
+Afghanistan,England,England,field,England,Wankhede Stadium,Mumbai,ODI
+West Indies,Bangladesh,Bangladesh,bat,Bangladesh,Wankhede Stadium,Sydney,ODI
+West Indies,New Zealand,West Indies,bat,West Indies,Eden Gardens,Melbourne,ODI
+India,New Zealand,New Zealand,field,India,Lord's,Kolkata,ODI
+India,England,India,field,England,Eden Gardens,Melbourne,ODI
+Pakistan,New Zealand,New Zealand,field,Pakistan,Lord's,London,ODI
+West Indies,England,West Indies,bat,England,Lord's,Kolkata,ODI
+Afghanistan,Australia,Afghanistan,field,Afghanistan,Wankhede Stadium,Mumbai,ODI
+England,West Indies,England,bat,England,Melbourne Cricket Ground,Sydney,ODI
+New Zealand,Bangladesh,Bangladesh,bat,Bangladesh,The Oval,London,ODI
+England,Sri Lanka,Sri Lanka,bat,Sri Lanka,The Oval,Kolkata,ODI
+Australia,New Zealand,Australia,field,New Zealand,Eden Gardens,Sydney,ODI
+New Zealand,Australia,New Zealand,field,New Zealand,The Oval,Melbourne,ODI
+West Indies,Australia,West Indies,bat,Australia,Lord's,Melbourne,ODI
+India,England,India,bat,England,Melbourne Cricket Ground,Melbourne,Test
+West Indies,Australia,West Indies,field,West Indies,Lord's,Mumbai,Test
+Australia,India,Australia,bat,India,The Oval,Kolkata,Test
+Sri Lanka,Bangladesh,Sri Lanka,bat,Bangladesh,Melbourne Cricket Ground,London,Test
+Pakistan,England,Pakistan,field,England,Wankhede Stadium,Sydney,Test
+Sri Lanka,Australia,Sri Lanka,field,Sri Lanka,Melbourne Cricket Ground,Kolkata,Test
+South Africa,Australia,Australia,field,South Africa,Wankhede Stadium,London,Test
+Sri Lanka,Afghanistan,Sri Lanka,bat,Sri Lanka,Melbourne Cricket Ground,Sydney,Test
+Pakistan,Afghanistan,Pakistan,bat,Afghanistan,Wankhede Stadium,London,Test
+Bangladesh,England,England,field,Bangladesh,Eden Gardens,Melbourne,Test
+Bangladesh,Pakistan,Bangladesh,field,Pakistan,Eden Gardens,Melbourne,Test
+West Indies,Sri Lanka,Sri Lanka,field,Sri Lanka,Melbourne Cricket Ground,London,Test
+England,India,India,field,India,Eden Gardens,Mumbai,Test
+West Indies,Pakistan,Pakistan,field,Pakistan,The Oval,Melbourne,Test
+England,Afghanistan,England,field,Afghanistan,Melbourne Cricket Ground,Mumbai,Test
+Bangladesh,Sri Lanka,Sri Lanka,field,Bangladesh,Wankhede Stadium,Kolkata,Test
+South Africa,Pakistan,Pakistan,bat,Pakistan,Wankhede Stadium,Mumbai,Test
+West Indies,Pakistan,Pakistan,bat,Pakistan,Wankhede Stadium,London,Test
+Pakistan,Bangladesh,Pakistan,field,Pakistan,The Oval,London,Test
+West Indies,India,West Indies,bat,India,Eden Gardens,Mumbai,Test
+Afghanistan,India,India,field,India,Wankhede Stadium,Melbourne,Test
+South Africa,Pakistan,Pakistan,field,South Africa,Lord's,Mumbai,Test
+New Zealand,India,India,field,India,Melbourne Cricket Ground,Melbourne,Test
+West Indies,England,West Indies,field,England,Lord's,Sydney,Test
+New Zealand,West Indies,West Indies,bat,West Indies,Lord's,Mumbai,Test
+England,New Zealand,New Zealand,field,England,The Oval,Mumbai,Test
+Australia,England,Australia,field,Australia,Wankhede Stadium,London,Test
+Sri Lanka,England,Sri Lanka,bat,England,The Oval,Sydney,Test
+West Indies,Afghanistan,Afghanistan,bat,West Indies,Melbourne Cricket Ground,Mumbai,Test
+West Indies,Afghanistan,Afghanistan,field,West Indies,Eden Gardens,Kolkata,Test
+New Zealand,Australia,Australia,bat,New Zealand,The Oval,Kolkata,Test
+Afghanistan,Australia,Australia,bat,Afghanistan,Melbourne Cricket Ground,Melbourne,Test
+New Zealand,India,India,field,New Zealand,Melbourne Cricket Ground,Mumbai,Test
+New Zealand,Pakistan,New Zealand,bat,Pakistan,Eden Gardens,Melbourne,Test
+South Africa,Sri Lanka,South Africa,bat,Sri Lanka,Eden Gardens,Melbourne,Test
+India,New Zealand,India,bat,New Zealand,Melbourne Cricket Ground,Melbourne,Test
+Bangladesh,India,Bangladesh,field,India,Lord's,London,Test
+Bangladesh,Sri Lanka,Sri Lanka,field,Sri Lanka,Lord's,London,Test
+South Africa,Australia,South Africa,field,Australia,Wankhede Stadium,Mumbai,Test
+Bangladesh,West Indies,West Indies,field,West Indies,Eden Gardens,Mumbai,Test
+West Indies,South Africa,South Africa,bat,South Africa,The Oval,Kolkata,Test
+England,South Africa,South Africa,bat,England,Lord's,Kolkata,Test
+Afghanistan,Sri Lanka,Sri Lanka,bat,Afghanistan,Wankhede Stadium,Kolkata,Test
+New Zealand,England,England,bat,New Zealand,Melbourne Cricket Ground,Mumbai,Test
+South Africa,Australia,Australia,field,South Africa,Eden Gardens,London,Test
+Afghanistan,India,India,bat,Afghanistan,The Oval,Sydney,Test
+Australia,South Africa,Australia,bat,Australia,Eden Gardens,Melbourne,Test
+Australia,Pakistan,Pakistan,field,Pakistan,Melbourne Cricket Ground,Mumbai,Test
+England,New Zealand,England,bat,England,Wankhede Stadium,London,Test
+Pakistan,Australia,Australia,field,Pakistan,Lord's,Sydney,Test
+South Africa,Australia,Australia,field,Australia,Wankhede Stadium,Kolkata,Test
+Sri Lanka,England,Sri Lanka,field,England,Lord's,London,Test
+New Zealand,West Indies,New Zealand,field,West Indies,Melbourne Cricket Ground,London,Test
+Bangladesh,India,Bangladesh,field,India,Melbourne Cricket Ground,Mumbai,Test
+New Zealand,South Africa,New Zealand,bat,South Africa,Lord's,Mumbai,Test
+India,Australia,Australia,field,India,Eden Gardens,London,Test
+Sri Lanka,Pakistan,Pakistan,bat,Sri Lanka,Lord's,Mumbai,Test
+India,West Indies,India,field,India,Lord's,Sydney,Test
+Pakistan,England,England,bat,England,Lord's,Mumbai,Test
+Pakistan,New Zealand,Pakistan,bat,New Zealand,The Oval,Sydney,Test
+South Africa,Afghanistan,South Africa,bat,South Africa,Eden Gardens,Mumbai,Test
+Pakistan,West Indies,Pakistan,bat,Pakistan,The Oval,Sydney,Test
+West Indies,Afghanistan,West Indies,field,Afghanistan,Melbourne Cricket Ground,Melbourne,Test
+Pakistan,South Africa,Pakistan,bat,Pakistan,Melbourne Cricket Ground,Melbourne,Test
+Afghanistan,England,Afghanistan,bat,England,Eden Gardens,Mumbai,Test
+England,South Africa,England,field,South Africa,Melbourne Cricket Ground,London,Test
+Sri Lanka,South Africa,Sri Lanka,bat,Sri Lanka,Eden Gardens,London,Test
+West Indies,New Zealand,New Zealand,bat,New Zealand,The Oval,Melbourne,Test
+Bangladesh,Australia,Bangladesh,bat,Bangladesh,The Oval,Mumbai,Test
+Afghanistan,Pakistan,Pakistan,bat,Afghanistan,Wankhede Stadium,Kolkata,Test
+Australia,Sri Lanka,Australia,field,Sri Lanka,The Oval,Melbourne,Test
+New Zealand,Pakistan,New Zealand,bat,New Zealand,The Oval,Kolkata,Test
+West Indies,Sri Lanka,Sri Lanka,field,Sri Lanka,Melbourne Cricket Ground,Mumbai,Test
+Australia,Afghanistan,Australia,bat,Afghanistan,Wankhede Stadium,Melbourne,Test
+West Indies,Pakistan,Pakistan,field,Pakistan,Eden Gardens,Mumbai,Test
+Pakistan,West Indies,Pakistan,bat,West Indies,Melbourne Cricket Ground,Sydney,Test
+Sri Lanka,England,England,field,England,Lord's,Sydney,Test
+West Indies,Pakistan,West Indies,bat,West Indies,Wankhede Stadium,Sydney,Test
+India,South Africa,India,bat,India,The Oval,Melbourne,Test
+England,Sri Lanka,England,field,England,Eden Gardens,Melbourne,Test
+Australia,Pakistan,Pakistan,bat,Australia,Melbourne Cricket Ground,Sydney,Test
+New Zealand,India,India,field,New Zealand,Melbourne Cricket Ground,Melbourne,Test
+New Zealand,Australia,New Zealand,bat,Australia,Lord's,Kolkata,Test
+India,New Zealand,India,bat,New Zealand,Wankhede Stadium,Mumbai,Test
+Bangladesh,West Indies,Bangladesh,bat,Bangladesh,Wankhede Stadium,Kolkata,Test
+Sri Lanka,New Zealand,Sri Lanka,bat,Sri Lanka,Melbourne Cricket Ground,Kolkata,Test
+West Indies,England,West Indies,bat,England,Eden Gardens,Sydney,Test
+England,West Indies,England,field,West Indies,The Oval,London,Test
+South Africa,Sri Lanka,South Africa,field,Sri Lanka,Wankhede Stadium,Melbourne,Test
+India,West Indies,India,bat,West Indies,Melbourne Cricket Ground,Mumbai,Test
+Sri Lanka,Australia,Sri Lanka,field,Sri Lanka,Lord's,Melbourne,Test
+South Africa,West Indies,West Indies,bat,South Africa,Wankhede Stadium,Mumbai,Test
+Sri Lanka,Afghanistan,Sri Lanka,field,Afghanistan,Eden Gardens,Sydney,Test
+India,Sri Lanka,Sri Lanka,bat,India,Melbourne Cricket Ground,Kolkata,Test
+England,New Zealand,New Zealand,field,New Zealand,Lord's,Kolkata,Test
+Afghanistan,Australia,Australia,bat,Afghanistan,Eden Gardens,London,Test
+South Africa,Bangladesh,Bangladesh,bat,South Africa,Wankhede Stadium,Melbourne,Test
+Sri Lanka,West Indies,West Indies,field,Sri Lanka,Lord's,Kolkata,Test
+Australia,Sri Lanka,Sri Lanka,field,Australia,Eden Gardens,Mumbai,Test
+Afghanistan,England,England,bat,Afghanistan,Eden Gardens,Melbourne,Test
+Pakistan,West Indies,Pakistan,bat,West Indies,Melbourne Cricket Ground,London,Test
+Afghanistan,Sri Lanka,Sri Lanka,field,Afghanistan,Wankhede Stadium,Mumbai,Test
+Afghanistan,South Africa,Afghanistan,bat,Afghanistan,Eden Gardens,Sydney,Test
+West Indies,New Zealand,West Indies,bat,West Indies,The Oval,Kolkata,Test
+West Indies,Bangladesh,Bangladesh,bat,West Indies,Eden Gardens,Kolkata,Test
+Australia,South Africa,Australia,field,Australia,Eden Gardens,Sydney,Test
+Pakistan,India,Pakistan,field,India,The Oval,Sydney,Test
+Sri Lanka,India,Sri Lanka,bat,Sri Lanka,Lord's,Melbourne,Test
+South Africa,Bangladesh,South Africa,bat,Bangladesh,Lord's,Sydney,Test
+India,Pakistan,India,field,Pakistan,Wankhede Stadium,London,Test
+England,South Africa,England,field,South Africa,Eden Gardens,Melbourne,Test
+England,Pakistan,England,bat,Pakistan,Wankhede Stadium,Kolkata,Test
+South Africa,Australia,Australia,bat,Australia,Lord's,Kolkata,Test
+India,England,India,bat,India,The Oval,Kolkata,Test
+England,South Africa,South Africa,field,England,Eden Gardens,Melbourne,Test
+Sri Lanka,India,Sri Lanka,bat,Sri Lanka,Melbourne Cricket Ground,Mumbai,Test
+Bangladesh,West Indies,Bangladesh,bat,Bangladesh,Melbourne Cricket Ground,Melbourne,Test
+South Africa,Bangladesh,Bangladesh,bat,Bangladesh,Eden Gardens,Melbourne,Test
+Sri Lanka,India,Sri Lanka,field,India,Lord's,Melbourne,Test
+Sri Lanka,New Zealand,Sri Lanka,bat,Sri Lanka,Wankhede Stadium,Mumbai,Test
+Pakistan,Australia,Australia,field,Pakistan,Wankhede Stadium,Kolkata,Test
+Pakistan,Bangladesh,Bangladesh,bat,Bangladesh,Lord's,Kolkata,Test
+South Africa,Pakistan,Pakistan,bat,South Africa,Eden Gardens,Mumbai,Test
+Bangladesh,England,England,bat,England,Wankhede Stadium,Kolkata,Test
+New Zealand,Pakistan,Pakistan,bat,New Zealand,Lord's,Melbourne,Test
+West Indies,Sri Lanka,Sri Lanka,field,West Indies,Melbourne Cricket Ground,Kolkata,Test
+Sri Lanka,Australia,Australia,bat,Sri Lanka,Lord's,Melbourne,Test
+India,Pakistan,India,bat,India,Melbourne Cricket Ground,Sydney,Test
+South Africa,Afghanistan,Afghanistan,bat,South Africa,Wankhede Stadium,Sydney,Test
+West Indies,South Africa,West Indies,bat,West Indies,Melbourne Cricket Ground,Kolkata,Test
+Pakistan,Bangladesh,Bangladesh,bat,Bangladesh,Wankhede Stadium,Mumbai,Test
+New Zealand,England,New Zealand,field,England,Eden Gardens,London,Test
+West Indies,Pakistan,West Indies,bat,Pakistan,Wankhede Stadium,Sydney,Test
+South Africa,Afghanistan,South Africa,bat,South Africa,The Oval,Kolkata,Test
+West Indies,England,England,field,West Indies,The Oval,Mumbai,Test
+India,Australia,India,bat,India,Lord's,Melbourne,Test
+Pakistan,West Indies,Pakistan,bat,Pakistan,Eden Gardens,Mumbai,Test
+Afghanistan,Pakistan,Pakistan,field,Afghanistan,Wankhede Stadium,Sydney,Test
+West Indies,Sri Lanka,West Indies,field,West Indies,Melbourne Cricket Ground,Melbourne,Test
+England,Sri Lanka,Sri Lanka,field,England,Wankhede Stadium,Sydney,Test
+Pakistan,Bangladesh,Pakistan,bat,Pakistan,The Oval,Kolkata,Test
+Australia,India,India,field,Australia,Eden Gardens,Kolkata,Test
+Australia,South Africa,South Africa,field,Australia,Melbourne Cricket Ground,Melbourne,Test
+Sri Lanka,New Zealand,New Zealand,field,Sri Lanka,Wankhede Stadium,Mumbai,Test
+Afghanistan,Sri Lanka,Sri Lanka,bat,Afghanistan,Melbourne Cricket Ground,London,Test
+Bangladesh,India,India,field,India,Lord's,Sydney,Test
+Pakistan,India,India,field,India,Melbourne Cricket Ground,Melbourne,Test
+Bangladesh,Australia,Australia,bat,Australia,Melbourne Cricket Ground,London,Test
+Bangladesh,England,England,field,England,Eden Gardens,Sydney,Test
+Afghanistan,Sri Lanka,Sri Lanka,field,Afghanistan,Eden Gardens,Mumbai,Test

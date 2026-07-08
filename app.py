@@ -12,46 +12,49 @@ def load_data():
     with open('model_results.pkl', 'rb') as f:
         return pickle.load(f)
 
-data = load_data()
+all_data = load_data()
+
+# --- Sidebar: Format Selection ---
+st.sidebar.title("⚙️ Settings")
+format_choice = st.sidebar.selectbox("Select Cricket Format", ["T20", "ODI", "Test"])
+
+data = all_data[format_choice]
 model = data['model']
 encoders = data['encoders']
 metrics = data['metrics']
-features = metrics['features']
+features = data['features']
 
 # --- Sidebar: Model Performance ---
-st.sidebar.title("📊 Model Performance")
-st.sidebar.markdown("### Cross-Validation")
-st.sidebar.write(f"**Mean Accuracy:** {metrics['cv_mean']:.4f}")
-st.sidebar.write(f"**Std Dev:** {metrics['cv_std']:.4f}")
-
-st.sidebar.markdown("### Hyperparameter Tuning")
-st.sidebar.write("**Best Parameters:**")
-for param, val in metrics['best_params'].items():
-    st.sidebar.write(f"- {param}: {val}")
-
-st.sidebar.markdown("### Final Evaluation")
-st.sidebar.write(f"**Test Accuracy:** {metrics['test_accuracy']:.4f}")
+st.sidebar.title("📊 Model Comparison (CV)")
+for model_name, m_data in metrics.items():
+    st.sidebar.markdown(f"### {model_name}")
+    st.sidebar.write(f"**CV Mean Accuracy:** {m_data['cv_mean']:.4f}")
+    st.sidebar.write(f"**Test Accuracy:** {m_data['test_accuracy']:.4f}")
+    if m_data['best_params'] != "Default":
+        st.sidebar.write("**Best Params:**")
+        st.sidebar.json(m_data['best_params'])
+    st.sidebar.divider()
 
 # --- Main UI ---
-st.title("🏏 IPL Match Winner Predictor")
-st.markdown("""
-Predict the winner of an IPL match based on historical data. 
-This model was trained using a **Random Forest Classifier** with **Hyperparameter Tuning** and **Cross-Validation**.
+st.title(f"🏏 {format_choice} Match Winner Predictor")
+st.markdown(f"""
+Predict the winner of a **{format_choice}** match. 
+The system automatically filters teams and venues based on the selected format.
 """)
 
 col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("Match Details")
-    team1 = st.selectbox("Select Team 1", encoders['team1'].classes_)
-    team2 = st.selectbox("Select Team 2", [t for t in encoders['team2'].classes_ if t != team1])
-    city = st.selectbox("Select City", encoders['city'].classes_)
-    venue = st.selectbox("Select Venue", encoders['venue'].classes_)
+    team1 = st.selectbox("Select Team 1", sorted(encoders['team1'].classes_))
+    team2 = st.selectbox("Select Team 2", sorted([t for t in encoders['team2'].classes_ if t != team1]))
+    city = st.selectbox("Select City", sorted(encoders['city'].classes_))
+    venue = st.selectbox("Select Venue", sorted(encoders['venue'].classes_))
 
 with col2:
     st.subheader("Toss Details")
-    toss_winner = st.selectbox("Toss Winner", [team1, team2])
-    toss_decision = st.selectbox("Toss Decision", encoders['toss_decision'].classes_)
+    toss_winner = st.selectbox("Toss Winner", sorted([team1, team2]))
+    toss_decision = st.selectbox("Toss Decision", sorted(encoders['toss_decision'].classes_))
 
 if st.button("🔮 Predict Winner"):
     # Prepare input data
@@ -69,11 +72,9 @@ if st.button("🔮 Predict Winner"):
     for feat in features:
         val = str(input_dict[feat])
         try:
-            # Check if value exists in encoder
             if val in encoders[feat].classes_:
                 encoded_input.append(encoders[feat].transform([val])[0])
             else:
-                # Handle unseen (shouldn't happen with selectbox)
                 encoded_input.append(0)
         except:
             encoded_input.append(0)
@@ -91,5 +92,6 @@ if st.button("🔮 Predict Winner"):
     st.info(f"Confidence Level: **{confidence:.2f}%**")
 
 st.divider()
-st.markdown("### ℹ️ About the Dataset")
-st.write("The dataset contains IPL match records from 2008 onwards, including details like teams, toss, venue, and city.")
+st.markdown("### ℹ️ Format Information")
+st.write(f"Currently showing prediction logic for **{format_choice}** matches.")
+st.write("Teams and venues are dynamically filtered to match the selected format.")
